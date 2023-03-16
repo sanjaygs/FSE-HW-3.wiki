@@ -22,12 +22,13 @@ JIRA integrates with a wide range of other tools, including development tools li
 * Community support: JIRA has a large and active community of users and developers, who provide support, share best practices, and contribute to the development of the tool.
 
 
-### Weaknesses:
-1. Lack of support for more advanced Agile methodologies.
-2. Limited customization options for workflows and boards.
-3. Limited reporting options, which can make it difficult to track progress in detail.
-4. Not as feature-rich, which may make it less suitable for larger, more complex projects or teams.
-5. Limited support and documentation available.
+### Disadvantages of JIRA:
+* Complexity: JIRA can be complex and difficult to set up and configure, especially for teams that are new to project management tools. The tool has a steep learning curve, and requires some level of technical expertise to use effectively.
+* Cost: JIRA is a commercial product, and can be expensive for small teams or organizations on a tight budget. While there are free and open-source alternatives available, they may not offer the same level of functionality or support as JIRA.
+* Customization limitations: While JIRA is highly customizable, some users may find that certain customization options are limited or require technical expertise to implement.
+* Performance issues: JIRA can be slow or unresponsive at times, especially for large or complex projects. This can be a frustration for users who rely on the tool for day-to-day project management.
+* User interface: While JIRA has undergone several UI updates over the years, some users still find the interface to be cluttered and difficult to navigate. This can make it harder to use the tool effectively, especially for new users.
+
 
 ## Jira Overview
 Atlassian Jira is a project planning tool that primarily leverages an Agile metodology support for project management which offers a range of features to help teams effectively manage their projects. With Jira, you can create customizable project workflows to match your team's specific needs and support multiple Agile methodologies such as Scrum and Kanban. Its core functionality includes: user stories and epics to break down large project requirements, sprint planning, ability to create high-leel roadmaps for stakeholders, issue tracking, time tracking to display how much time was spent on specific task themselves and estimated remaining work time, additonal custom fields and filters for organization, reporting and a wide variety of integration with Slack, Confluence, Trello, and Bitbucket. According to Atlassian, "65,000+ companies globally have adopted Jira for its flexibility to support any type of project and extensibility to work with thousands of apps and integrations."
