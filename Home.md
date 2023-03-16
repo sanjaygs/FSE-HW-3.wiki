@@ -3,22 +3,24 @@ Welcome to the FSE-HW-3 wiki!
 Team: Innovation Insurgents!! <br>
 
 ## Introduction
-Project planning and management tools are an essential part of the software development process. They help teams manage complex projects, track progress, and collaborate effectively. There are several tools out there that industries and develpers utililize for project planning, and this wiki page will cover an analysis between Github Projects, a newer tool, and Jira, an established industry tool.
+Project planning and management tools are software applications designed to help teams plan, organize, track, and collaborate on projects. These tools typically provide a range of features to support various aspects of project management, including scheduling, task management, resource allocation, reporting, and collaboration. 
 
-Jira was developed and launched in 2002 by Atlassian. The inspiration behind Jira is rooted in the need for better project management tools by the company's founders. Mike and Scott, the founders, were incredibly dissatisfied with existing project management solutions available at the time. The pair, who were developers themselves, sought to create a tool that was specifically tailored to the needs of software developers.
+JIRA is a popular project management tool developed by Atlassian. It was first released in 2002 as a bug tracking system as the Atlassian founders Mike Cannon-Brookes and Scott Farquhar needed a bug tracking system for their own software development projects. Since the then available tools were expensive and difficult to use, they decided to take matters into their own hands and invented JIRA.
 
-A less senior tool, Github Projects was introduced in 2016 to enable developers to manage and monitor project tasks within the Github platform directly. The inspiration for Github Projects was driven by feedback from users who expressed a desire for an improved approach to managing their work and progress tracking in GitHub itself.
+Pivotal Tracker was first released in 2007 by Pivotal Labs. It was initially developed by Pivotal Labs for internal use as many software development teams inside Pivotal Labs were struggling with project management. Traditional project management methods were often too rigid and inflexible, and didn't allow teams to adapt to changing requirements or priorities. Pivotal Labs saw an opportunity to develop a tool that could help teams manage their projects more effectively, and decided to create Pivotal Tracker.
 
 ## Github Projects Overview
-Github Projects is a project planning tool that uses a Kanban-style board to manage and visualize project tasks, enabling users to track progress and prioritize work. Some of its core functionality includes: customizable workflows, buit out project templates for users, issue tracking, tracking of milestones, categorization of issues with lables, issue assignment, reporting features, and a major collaboration edge right in the repository. Github projects is a relatively new tool comapred to Jira, but has stellarly met the needs to developers. It is widely used by various industry organizations that work on software development projects. Some examples of organizations that use GitHub Projects include: Microsoft on VS Code, Mozilla for SuMo (Support Mozilla) and NASA on various open-soruce explorations!
+JIRA is a project management tool developed by Atlassian that is widely used by software development teams. It provides a centralized platform for teams to collaborate, manage tasks and issues, and monitor project progress. JIRA is highly customizable and can be adapted to fit the needs of any team or project. It can support a wide range of project management methodologies, including agile, Scrum, and Kanban. 
 
-Now that we've covered the history and features of Github Projects, let's take a closer look at its strengths and weaknesses. By examining the advantages and drawbacks of this tool, we can gain a better understanding of its suitability for different types of software development projects.
+JIRA integrates with a wide range of other tools, including development tools like Bitbucket and GitHub. It can handle thousands of users and millions of issues, and can be deployed in a variety of environments. JIRA provides powerful reporting and analytics features, including customizable dashboards, charts, and graphs. It has a large and active community of users and developers. However, JIRA can be complex and difficult to set up and configure, especially for teams that are new to project management tools. It can also be expensive for small teams or organizations on a tight budget. Customization options may be limited or require technical expertise to implement. JIRA can also be slow or unresponsive at times, especially for large or complex projects. Some users may find the interface to be cluttered and difficult to navigate.
 
-### Strengths:
-1. Integration with Github for seamless code management and collaboration.
-2. Easy-to-use interface.
-3. Kanban-style boards provide a straightforward way to manage project tasks and progress.
-4. Popular for working on open source or public projects.
+### Advantages of JIRA:
+* Customizable: JIRA is highly customizable and can be adapted to fit the needs of any team or project. Users can create custom workflows, fields, and issue types, and can configure JIRA to support a wide range of project management methodologies.
+* Integration with other tools: JIRA integrates with a wide range of other tools, including development tools like Bitbucket and GitHub, collaboration tools like Confluence, and testing tools like Zephyr. This makes it easy for teams to use JIRA alongside their existing tools and workflows.
+* Scalability: JIRA is designed to scale from small teams to large enterprises. It can handle thousands of users and millions of issues, and can be deployed in a variety of environments, including cloud, on-premise, and hybrid.
+* Reporting and analytics: JIRA provides powerful reporting and analytics features, including customizable dashboards, charts, and graphs. This allows teams to track project progress, identify bottlenecks and areas for improvement, and make data-driven decisions.
+* Community support: JIRA has a large and active community of users and developers, who provide support, share best practices, and contribute to the development of the tool.
+
 
 ### Weaknesses:
 1. Lack of support for more advanced Agile methodologies.
