@@ -1,5 +1,3 @@
-Welcome to the FSE-HW-3 wiki!
-
 * Team: "1"+"4"="14"<br>
 * Author: Sanjay Gangarekalve Somashekar
 
