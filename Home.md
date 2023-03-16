@@ -1,6 +1,7 @@
 Welcome to the FSE-HW-3 wiki!
 
-Team: "1"+"4"="14"<br>
+* Team: "1"+"4"="14"<br>
+* Author: Sanjay Gangarekalve Somashekar
 
 ## Introduction
 Project planning and management tools are software applications designed to help software development teams plan, organize, track, and collaborate on projects. Scheduling, task management, resource allocation, reporting, and collaboration are some of the features that the Project planning and management tools provide you for your software development teams.
