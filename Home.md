@@ -52,16 +52,20 @@ Limited project management methodologies: Pivotal Tracker is designed to support
 
 
 ## Let's Compare the Two!
-Jira and Github Projects are two popular project planning tools that are commonly used by software developers. While both tools have similar features, they differ in terms of their focus and the needs they address. Here is a comparison of Jira and Github Projects and why a software developer might use one over the other:
+Pivotal Tracker and JIRA are two popular project management tools that are widely used by software development teams. While both tools share some similarities, there are also several key differences between the two.
+* Methodology: Pivotal Tracker is designed to support agile development methodologies, while JIRA can support a wider range of methodologies, including agile, Scrum, and Kanban.
+* Workflow: Pivotal Tracker provides a streamlined workflow that emphasizes collaboration and communication between team members, while JIRA provides a more complex workflow that allows for greater customization.
+* Customization: JIRA is highly customizable and can be adapted to fit the needs of any team or project. Pivotal Tracker is less customizable, which may be an advantage for teams that want a simpler tool that doesn't require extensive setup or configuration.
+* Reporting and analytics: Both tools provide powerful reporting and analytics features, but JIRA may offer more customization options and flexibility in this area.
+Integration with other tools: Both tools integrate with a wide range of development tools, but JIRA may have a wider range of integrations available.
+* User interface: Pivotal Tracker has a simple and easy-to-use interface, while JIRA can be more complex and difficult to navigate.
+Ultimately, the choice between Pivotal Tracker and JIRA will depend on the specific needs and preferences of each team. Teams that are focused on agile development and want a simpler tool may prefer Pivotal Tracker, while teams that need greater customization and flexibility may prefer JIRA. Both tools have their advantages and disadvantages, and teams should carefully evaluate both options before making a decision.
 
-In terms of use case and target audience, Jira is primarily focused on project management, while Github Projects is integrated with Github, a platform focused on version control and collaboration. Jira offers more comprehensive support for Agile methodologies such as Scrum, while Github Projects offers a simpler Kanban-style board. Scrum is one of the most popular project planning frameworks which gives Jira an edge in indsutry.
-
-When diving into functionality, the two offer very similar workflow, reporting and project planning featues. However, Jira offers more flexibility in terms of customizing workflows, while Github Projects offers more straightforward, pre-defined workflows. In terms of workflows, a major positive about Github Projects are the availiable ready-made project templates offered to start off! Both tools offer integrations with other tools, but Github Projects is more tightly integrated with Github, making it easier to manage code changes alongside project management.
-Not to mention, Github Projects is generally easier to use and navigate, while Jira is much more complex and require more training. 
 
 ## Conclusion
 
-In conclusion, Jira is a more robust project planning tool with advanced features and customization options, making it a good fit for larger teams or more complex projects. However, it can be more complex and costly to implement. Github Projects, on the other hand, is a simpler and more affordable tool that is integrated with Github and ideal for smaller teams working on open source or public projects. However, it may not be suitable for larger or more complex projects with more demanding project management needs. 
+Ultimately, the choice between Pivotal Tracker and JIRA will depend on the specific needs and preferences of each team. Teams that are focused on agile development and want a simpler tool may prefer Pivotal Tracker, while teams that need greater customization and flexibility may prefer JIRA. Both tools have their advantages and disadvantages, and teams should carefully evaluate both options before making a decision.
+
 
 ## References
 - https://jexo.io/blog/atlassian-jira-history/
