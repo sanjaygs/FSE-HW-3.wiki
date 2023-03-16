@@ -9,7 +9,7 @@ JIRA is a popular project management tool developed by Atlassian. It was first r
 
 Pivotal Tracker was first released in 2007 by Pivotal Labs. It was initially developed by Pivotal Labs for internal use as many software development teams inside Pivotal Labs were struggling with project management. Traditional project management methods were often too rigid and inflexible, and didn't allow teams to adapt to changing requirements or priorities. Pivotal Labs saw an opportunity to develop a tool that could help teams manage their projects more effectively, and decided to create Pivotal Tracker.
 
-## Github Projects Overview
+## JIRA Overview
 JIRA is a project management tool developed by Atlassian that is widely used by software development teams. It provides a centralized platform for teams to collaborate, manage tasks and issues, and monitor project progress. JIRA is highly customizable and can be adapted to fit the needs of any team or project. It can support a wide range of project management methodologies, including agile, Scrum, and Kanban. 
 
 JIRA integrates with a wide range of other tools, including development tools like Bitbucket and GitHub. It can handle thousands of users and millions of issues, and can be deployed in a variety of environments. JIRA provides powerful reporting and analytics features, including customizable dashboards, charts, and graphs. It has a large and active community of users and developers. However, JIRA can be complex and difficult to set up and configure, especially for teams that are new to project management tools. It can also be expensive for small teams or organizations on a tight budget. Customization options may be limited or require technical expertise to implement. JIRA can also be slow or unresponsive at times, especially for large or complex projects. Some users may find the interface to be cluttered and difficult to navigate.
@@ -30,23 +30,26 @@ JIRA integrates with a wide range of other tools, including development tools li
 * User interface: While JIRA has undergone several UI updates over the years, some users still find the interface to be cluttered and difficult to navigate. This can make it harder to use the tool effectively, especially for new users.
 
 
-## Jira Overview
-Atlassian Jira is a project planning tool that primarily leverages an Agile metodology support for project management which offers a range of features to help teams effectively manage their projects. With Jira, you can create customizable project workflows to match your team's specific needs and support multiple Agile methodologies such as Scrum and Kanban. Its core functionality includes: user stories and epics to break down large project requirements, sprint planning, ability to create high-leel roadmaps for stakeholders, issue tracking, time tracking to display how much time was spent on specific task themselves and estimated remaining work time, additonal custom fields and filters for organization, reporting and a wide variety of integration with Slack, Confluence, Trello, and Bitbucket. According to Atlassian, "65,000+ companies globally have adopted Jira for its flexibility to support any type of project and extensibility to work with thousands of apps and integrations."
+## Pivotal Tracker Overview
+Pivotal Tracker is a project management tool developed by Pivotal Labs that is widely used by software development teams. It provides a simple, lightweight platform for teams to plan, track, and manage their work. Pivotal Tracker is designed to support agile development methodologies, and focuses on delivering value to customers through iterative development. It provides a streamlined workflow that emphasizes collaboration and communication between team members. 
 
-Now that we've covered the history and features of Jira, let's take a closer look at its strengths and weaknesses. By examining the advantages and drawbacks of this tool, we can gain a better understanding of its suitability for different types of software development projects.
+Pivotal Tracker integrates with a wide range of development tools, including GitHub and GitLab. It is cloud-based and can be accessed from anywhere with an internet connection. Pivotal Tracker provides real-time updates and notifications, allowing teams to stay on top of changes and updates to their projects. It also provides powerful reporting and analytics features, including customizable dashboards and burn-down charts. However, Pivotal Tracker may not be as customizable as some other project management tools, and may not support all project management methodologies. It also has limited integrations with non-development tools.
 
-### Strengths:
-1. Support for Agile methodologies beyond Kanban.
-2. Customizable workflows that can be tailored to the needs of the team.
-3. Extensive reporting options, including burn-down charts and velocity charts, to help measure progress and identify areas for improvement.
-4. Integrates with a wide range of other tools.
-5. Good support and documentation available.
+### Advantages of Pivotal Tracker:
+* Agile methodology: Pivotal Tracker is designed to support agile development methodologies, which emphasize iterative development cycles and continuous delivery of working software.
+* Streamlined workflow: Pivotal Tracker provides a simple, lightweight platform for teams to plan and manage their work. The tool focuses on collaboration and communication between team members, with a streamlined workflow that emphasizes progress and visibility.
+* Real-time updates: Pivotal Tracker provides real-time updates and notifications, allowing teams to stay on top of changes and updates to their projects. This helps ensure that everyone is aware of changes to the project and can respond quickly to issues or changes.
+* Integration with development tools: Pivotal Tracker integrates with a wide range of development tools, including GitHub, GitLab, and Jenkins. This allows teams to use Pivotal Tracker alongside their existing development tools and workflows.
+* Reporting and analytics: Pivotal Tracker provides powerful reporting and analytics features, including customizable dashboards and burn-down charts. This allows teams to track project progress, identify bottlenecks and areas for improvement, and make data-driven decisions.
 
-### Weaknesses:
-1. Extremely complex and difficult to learn for some users, high barrier of entry.
-2. High cost for larger teams or enterprise-level features.
-3. Limited flexiblilty and customization in the user interface.
-4. Can be slow or resource-intensive for large projects.
+
+### Disadvantages of Pivotal Tracker:
+* Limited customization: Pivotal Tracker may not be as customizable as some other project management tools. While the tool provides a range of features and options, there may be limitations on how much teams can customize the tool to fit their specific needs.
+* Limited integrations: While Pivotal Tracker integrates with a wide range of development tools, it may have limited integrations with non-development tools. This can be a disadvantage for teams that rely on a wide range of tools to manage their work.
+* Learning curve: While Pivotal Tracker is designed to be easy to use, there may be a learning curve for teams that are new to agile development methodologies. This may require additional training or support to ensure that everyone is using the tool effectively.
+Limited project management methodologies: Pivotal Tracker is designed to support agile development methodologies, which may not be suitable for all types of projects or teams. Teams that use other project management methodologies may need to look for a different tool to fit their needs.
+* Cost: Pivotal Tracker is a commercial product, and may be expensive for small teams or organizations on a tight budget. While there is a free version available, it may not offer the same level of functionality or support as the paid version.
+
 
 ## Let's Compare the Two!
 Jira and Github Projects are two popular project planning tools that are commonly used by software developers. While both tools have similar features, they differ in terms of their focus and the needs they address. Here is a comparison of Jira and Github Projects and why a software developer might use one over the other:
