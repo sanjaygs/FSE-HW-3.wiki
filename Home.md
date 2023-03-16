@@ -70,10 +70,9 @@ Ultimately, the choice between Pivotal Tracker and JIRA will depend on the speci
 
 
 ## References
-- https://jexo.io/blog/atlassian-jira-history/
-- https://techcrunch.com/2016/09/14/github-gets-built-in-project-management-tools-and-support-for-reviews/
-- https://github.com/microsoft/vscode/projects?type=classic
-- https://github.com/orgs/nasa/projects?query=is%3Aopen
-- https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-
-- https://www.tutorialspoint.com/jira/jira_overview.html
-- https://www.atlassian.com/software/jira/guides/getting-started/who-uses-jira
+- https://www.atlassian.com/software/jira
+- https://project-management.com/the-pros-and-cons-of-using-jira-software/
+- https://www.atlassian.com/software/jira/comparison/jira-vs-pivotal-tracker
+- https://www.pivotaltracker.com/agile/tracker-vs-jira
+- https://www.pivotaltracker.com/
+- https://testlify.com/test-library/atlassian-tools/
